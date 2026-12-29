@@ -1,0 +1,25 @@
+@media (max-width: 768px) {
+
+    .header {
+        position: relative;
+        flex-wrap: wrap;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .navbar {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        padding: 20px 0 10px;
+    }
+
+    .navbar.show {
+        display: flex;
+    }
+
+}
