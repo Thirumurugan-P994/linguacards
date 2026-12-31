@@ -71,3 +71,234 @@
 .demo-section h1 {
     margin-bottom: 15px;
 }
+
+
+/* =========================
+   HOME / HERO SECTION
+========================= */
+
+.home-section {
+    padding: 80px 7%;
+    background: linear-gradient(135deg, #eef2ff, #f8fafc);
+}
+
+.hero-content {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.hero-tag {
+    display: inline-block;
+    padding: 9px 16px;
+    border-radius: 25px;
+    background: #e0e7ff;
+    color: #4f46e5;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin: 22px 0;
+    color: #1e293b;
+}
+
+.hero-text h1 span {
+    color: #4f46e5;
+}
+
+.hero-text > p {
+    color: #64748b;
+    font-size: 17px;
+    line-height: 1.7;
+    max-width: 550px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.btn-primary,
+.btn-secondary {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: #4f46e5;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #3730a3;
+}
+
+.btn-secondary {
+    border: 1px solid #4f46e5;
+    color: #4f46e5;
+}
+
+.btn-secondary:hover {
+    background: #e0e7ff;
+}
+
+.hero-highlights {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+    margin-top: 45px;
+}
+
+.hero-highlights h3 {
+    font-size: 25px;
+    color: #4f46e5;
+}
+
+.hero-highlights p {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* Hero Visual */
+
+.hero-visual {
+    min-height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.floating-card {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    width: 85%;
+    box-shadow: 0 15px 35px rgba(30, 41, 59, 0.10);
+}
+
+.card-one {
+    border-left: 5px solid #4f46e5;
+}
+
+.card-one span,
+.card-two span {
+    color: #6366f1;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.card-one h2 {
+    margin: 15px 0 8px;
+    font-size: 28px;
+}
+
+.card-one p,
+.card-two p {
+    color: #64748b;
+    line-height: 1.5;
+}
+
+.card-one small {
+    display: inline-block;
+    margin-top: 15px;
+    color: #64748b;
+}
+
+.card-two {
+    width: 70%;
+    align-self: flex-end;
+}
+
+.card-two h3 {
+    margin: 12px 0;
+}
+
+/* =========================
+   SPACED REPETITION SECTION
+========================= */
+
+.srs-section {
+    padding: 70px 7%;
+    background: white;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading span {
+    color: #4f46e5;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.section-heading h2 {
+    margin: 12px 0;
+    font-size: 32px;
+}
+
+.section-heading p {
+    color: #64748b;
+}
+
+.srs-content {
+    max-width: 1100px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.srs-description h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.srs-description p {
+    color: #64748b;
+    line-height: 1.8;
+}
+
+.srs-table-wrapper {
+    overflow-x: auto;
+}
+
+.srs-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.srs-table th,
+.srs-table td {
+    padding: 15px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.srs-table th {
+    background: #4f46e5;
+    color: white;
+}
+
+.srs-table tr:hover {
+    background: #eef2ff;
+}

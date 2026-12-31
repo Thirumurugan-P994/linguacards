@@ -23,3 +23,48 @@
     }
 
 }
+
+
+/* Home Section Responsive */
+
+@media (max-width: 768px) {
+
+    .home-section {
+        padding: 50px 6%;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .hero-text h1 {
+        font-size: 36px;
+    }
+
+    .hero-visual {
+        min-height: auto;
+    }
+
+    .floating-card {
+        width: 100%;
+    }
+
+    .card-two {
+        width: 85%;
+    }
+
+    .hero-highlights {
+        gap: 20px;
+    }
+
+    .srs-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+}
